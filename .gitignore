@@ -1,0 +1,57 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.venv/
+venv/
+env/
+
+# Data and private artifacts
+data/
+datasets/
+raw_data/
+annotated_data/
+full_dataset/
+runs/
+checkpoints/
+weights/
+models/
+artifacts/
+outputs/
+wandb/
+mlruns/
+
+# Model files
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+*.weights
+*.ckpt
+
+# Archives and media
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.avi
+*.mov
+
+# Logs
+*.log
+
+# Common local paths
+Drive/
+content/
